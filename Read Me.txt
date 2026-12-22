@@ -1,0 +1,18 @@
+Hi There!
+Thanks for using CheckMaite!
+
+To use CheckMaite extension you need to Follow these steps:
+ 1. Make sure you have the right folder named "CheckMaite Extension" You should find the extension's files directly in it.
+ 2. Unzip it by right clicking on it then click extract files.
+ 3. Open Your browser.
+ 4. Click the three lines (☰) or three dots (...) in the tools line.
+ 5. In the opened menu find extensions and drag your mouse over it.
+ 6. Another small menu should appear where you would probably find "manage extensions" button click it.
+ 7. Another tab should open
+ 8. In that tab find the button "Developer Mode" and turn it on
+ 9. Go into your file explorer and drag the extension's folder in that extensions tab
+ 10. Go to chess.com if chess.com was already open then refresh the tab
+-------------------------- That's it --------------------------
+Enjoy using CheckMaite! ♟️
+
+You can join our discord server for new updates and new cheats: https://discord.gg/Rmc3QDA2FN
